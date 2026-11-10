@@ -1,0 +1,193 @@
+<mjml>
+  <mj-head>
+    <mj-attributes>
+      <mj-all font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" />
+      <mj-text font-size="16px" color="#333333" line-height="24px" />
+      <mj-section background-color="#ffffff" padding="20px" />
+      <mj-button
+        background-color="#68246D"
+        color="#ffffff"
+        font-weight="bold"
+        border-radius="4px"
+      />
+    </mj-attributes>
+    <mj-style>
+      .header-text {
+        letter-spacing: 2px;
+        text-transform: uppercase;
+      }
+      li {
+        margin-bottom: 8px;
+      }
+      .exec-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 10px;
+      }
+      .exec-table td {
+        padding: 8px;
+        border-bottom: 1px solid #ddd;
+        font-size: 14px;
+      }
+      .role-name {
+        font-weight: bold;
+        color: #68246D;
+        width: 40%;
+      }
+    </mj-style>
+  </mj-head>
+
+  <mj-body background-color="#f4f4f4">
+    <mj-section background-color="#68246D" padding="40px 20px">
+      <mj-column>
+        <mj-image
+          width="300px"
+          src="https://harryrich02.github.io/DUMC/img/dumcCrest.png"
+          alt="DUMC Crest"
+        />
+        <mj-text
+          align="center"
+          color="#ffffff"
+          font-size="28px"
+          font-weight="900"
+          css-class="header-text"
+        >
+          WAD WEEKLY
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <mj-section padding-top="30px">
+      <mj-column>
+        <mj-text>
+          It's so quiet here... don't have much to add today. Do not fret though, next week I shall provide a recap of Peak Meet I in the form of an epic poem!
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <mj-section padding-bottom="0px">
+      <mj-column>
+        <mj-text font-size="22px" font-weight="bold" color="#68246D"
+          >📅 COMING UP</mj-text
+        >
+        <mj-divider border-width="2px" border-color="#68246D" />
+        <mj-text>
+          <ul>
+            <li><strong>Wed:</strong> NUBS R2 (Big Depot)
+            <li><strong>Wed 10:00am:</strong> DUMCoffee (Riverview Kitchen)</li>
+            <li><strong>Thu 8:00pm:</strong> Team Training (DCC)</li>
+            <li><strong>Fri-Sun:</strong> Peak Meet I (Peak District)</li>
+            <li>
+              <strong>Mon 7:30pm:</strong>Pyjama Day Beer & Boulder (DCC + The Water
+              House)
+            </li>
+          </ul>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <mj-section padding-top="0px">
+      <mj-column
+        border="2px solid #7E317B"
+        background-color="#fdf7fd"
+        border-radius="8px"
+        padding="10px"
+      >
+        <mj-text font-size="18px" font-weight="bold" color="#7E317B" align="center"
+          >Code of Conduct Reminder</mj-text
+        >
+        <mj-text>
+          Please can you all re-read the Student Athlete Code of Conduct and refresh yourself on expected behaviours to make sure Team Durham clubs are an inclusive and safe environment for all members.</br>
+          &nbsp;&nbsp;&nbsp;&nbsp;Team Durham take all reports of concern seriously, and depending on the seriousness of those concerns, you can be excluded from the club, and if serious enough it can be escalated higher to the University conduct team.</br>
+          &nbsp;&nbsp;&nbsp;&nbsp;We want everyone to enjoy their university sporting experience and feel comfortable, respected and safe within their clubs. There is a responsibility on everyone to contribute to that environment. This is not us saying don’t go out and enjoy yourself at socials, but having fun should never come at the expense of making others feel uncomfortable.</br> 
+          &nbsp;&nbsp;&nbsp;&nbsp;I hope the club can and move forward positively from some recent concerns that have been highlighted.</br>
+          &nbsp;&nbsp;&nbsp;&nbsp;Thank you for your cooperation and support with this.
+        </mj-text>
+        <mj-text align="center">
+          <strong>Please see attached.</strong>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <mj-section background-color="#fafafa">
+      <mj-column>
+        <mj-text font-size="22px" font-weight="bold" color="#68246D"
+          >🧗 LAST WEEK IN THE DUMC</mj-text
+        >
+        <mj-divider border-width="2px" border-color="#68246D" />
+
+        <mj-text font-size="18px" font-weight="bold"
+          >Kepier Trip</mj-text
+        >
+        <mj-text>
+          After a drizzly start in the afternoon, we explored some new rock in kepier wood, abandoning one spot after a jug came off in our esteemed social secs hand. Then we spent a long time climbing at the main spot apart from a minor photo shoot until it got too dark. Ethan and Ben made a couple new routes in the newly discovered kep cave. Watch out for the kepier goblin lurking there.</br>
+          <strong>- Alex</strong>
+        </mj-text>
+      <mj-image src="https://harryrich02.github.io/DUMC/img/chris-theCreationOfAdam.jpg" width="400px" height="300px" alt="Ben and Chris recreate The Creation of Adam at Kepier" />
+        <mj-image src="https://harryrich02.github.io/DUMC/img/remi-kepier.jpg" width="225px" height="300px" alt="Hi there I'm using WhatsApp" />
+    </mj-section>
+
+    <mj-section padding-top="40px">
+      <mj-column border="2px dashed #68246D" border-radius="10px">
+        <mj-text
+          align="center"
+          font-size="20px"
+          font-weight="bold"
+          color="#68246D"
+          >💪 WAD OF THE WEEK</mj-text
+        >
+        <mj-text align="center" font-style="italic">
+          Alex for rapid production of something to include this week
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <mj-section padding-top="20px" padding-bottom="40px">
+      <mj-column>
+        <mj-text>
+          <strong>Harry Richards</strong><br />
+          DUMC President
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <mj-section background-color="#222222" padding="40px 20px">
+      <mj-column vertical-align="middle">
+        <mj-image
+          width="120px"
+          src="https://harryrich02.github.io/DUMC/img/dumcLogo.png"
+          alt="DUMC Logo"
+        />
+      </mj-column>
+      <mj-column vertical-align="middle">
+        <mj-text
+          color="#ffffff"
+          font-size="14px"
+          align="center"
+          padding-bottom="10px"
+        >
+          <strong>Durham University Mountaineering Club</strong>
+        </mj-text>
+        <mj-social font-size="15px" icon-size="30px" mode="horizontal">
+          <mj-social-element
+            name="instagram"
+            href="https://www.instagram.com/du.mountaineering"
+            background-color="#68246D"
+          ></mj-social-element>
+          <mj-social-element
+            name="facebook"
+            href="https://www.facebook.com/groups/DUMC.Forum"
+            background-color="#68246D"
+          ></mj-social-element>
+        </mj-social>
+        <mj-text align="center" font-size="13px" padding-top="15px">
+          <a
+            href="https://mountaineeringclub.webspace.durham.ac.uk/"
+            style="color: #ffffff; text-decoration: underline"
+            >Visit our Website</a
+          >
+        </mj-text>
+      </mj-column>
+    </mj-section>
+  </mj-body>
+</mjml>
