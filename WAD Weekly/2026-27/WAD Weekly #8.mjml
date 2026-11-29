@@ -4,12 +4,7 @@
       <mj-all font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" />
       <mj-text font-size="16px" color="#333333" line-height="24px" />
       <mj-section background-color="#ffffff" padding="20px" />
-      <mj-button
-        background-color="#68246D"
-        color="#ffffff"
-        font-weight="bold"
-        border-radius="4px"
-      />
+      <mj-button background-color="#68246D" color="#ffffff" font-weight="bold" border-radius="4px" />
     </mj-attributes>
     <mj-style>
       .header-text {
@@ -31,7 +26,7 @@
       }
       .role-name {
         font-weight: bold;
-        color: #68246D;
+        color: #68246d;
         width: 40%;
       }
     </mj-style>
@@ -40,71 +35,44 @@
   <mj-body background-color="#f4f4f4">
     <mj-section background-color="#68246D" padding="40px 20px">
       <mj-column>
-        <mj-image
-          width="300px"
-          src="https://harryrich02.github.io/DUMC/img/dumcCrest.png"
-          alt="DUMC Crest"
-        />
-        <mj-text
-          align="center"
-          color="#ffffff"
-          font-size="28px"
-          font-weight="900"
-          css-class="header-text"
-        >
-          WAD WEEKLY
-        </mj-text>
+        <mj-image width="300px" src="https://harryrich02.github.io/DUMC/img/dumcCrest.png" alt="DUMC Crest" />
+        <mj-text align="center" color="#ffffff" font-size="28px" font-weight="900" css-class="header-text"> WAD WEEKLY </mj-text>
       </mj-column>
     </mj-section>
 
     <mj-section padding-top="30px">
       <mj-column>
-        <mj-text>
-          Now you may be thinking: "Harry, where have you been? It's been nearly a week and a half with no WAD! Surely it can't take that long, whatever shall I do without your prose!" And I get it, really I do. But look back at how far you came, you did so well without my intervention my dears. However, you made a bold assumption in your statement. Might I remind you that the Oddyssey took centuries before Homer committed it to text, and my write up of Peak Meet A required a similar oral tradition to develop before I could write it down. Today, that time has come...
-        </mj-text>
+        <mj-text> You may have heard rumours, whisperings even, of a grand tale soon to grace this mailing list. However, such a tale takes time to write, and frankly it is delaying the important flow of information in this club. So unfortunately the extract below is just a teaser, with the rest to come soon (or not soon, depending on Pres' coursework). Soz... </mj-text>
       </mj-column>
     </mj-section>
 
     <mj-section padding-top="0px">
-      <mj-column
-        border="2px solid #7E317B"
-        background-color="#fdf7fd"
-        border-radius="8px"
-        padding="10px"
-      >
-        <mj-text font-size="18px" font-weight="bold" color="#7E317B" align="center"
-          >Movember</mj-text
-        >
+      <mj-column border="2px solid #7E317B" background-color="#fdf7fd" border-radius="8px" padding="10px">
+        <mj-text font-size="18px" font-weight="bold" color="#7E317B" align="center">Movember</mj-text>
         <mj-text>
-          Movember is a global charity dedicated to changing the face of men's health, raising money for and increasing awareness of prostate and testicular cancer, and mental health prevention.</br>
-          &nbsp;&nbsp;&nbsp;&nbsp;We're so close to a few major challenges, so keep the donations coming in! If I can sacrifice my face (still not sure all the pie is out of my ear) then you can contribute a small amount to a great cause!
+          Movember is a global charity dedicated to changing the face of men's health, raising money for and increasing awareness of prostate and testicular cancer, and mental health prevention.<br />
+          &nbsp;&nbsp;&nbsp;&nbsp;We're just £13 off our next goal, so keep the donations coming in! If I can sacrifice my face (still not sure all the pie is out of my ear) then you can contribute a small amount to a great cause!
         </mj-text>
         <mj-text align="center">
-        <strong>Checkout out our Instagram for more information</strong>
+          <strong>Checkout out our Instagram for more information</strong>
         </mj-text>
         <mj-text align="center">
-          <a
-            href="https://movember.com/t/durham-university-mountaineering-club?mc=1"
-            style="
-              color: #7e317b;
-              text-decoration: underline;
-              font-weight: bold;
-            "
-            >Donate Here</a
-          >
+          <a href="https://movember.com/t/durham-university-mountaineering-club?mc=1" style="color: #7e317b; text-decoration: underline; font-weight: bold">Donate Here</a>
         </mj-text>
       </mj-column>
     </mj-section>
 
     <mj-section padding-bottom="0px">
       <mj-column>
-        <mj-text font-size="22px" font-weight="bold" color="#68246D"
-          >📅 COMING UP</mj-text
-        >
+        <mj-text font-size="22px" font-weight="bold" color="#68246D">📅 COMING UP</mj-text>
         <mj-divider border-width="2px" border-color="#68246D" />
         <mj-text>
           <ul>
-            <li><strong>Mon 7:30pm:</strong> Beer & Boulder (DCC + The Water House)</li>
+            <li>
+              <strong>Mon 7:30pm:</strong> Beer & Boulder (DCC + The Water House)<br />
+              <i>Come along to pick up your Team Durham Membership Stickers!</i>
+            </li>
+            <li><strong>Wed 6:30pm:</strong> BritRock Film Tour (SU)</li>
             <li><strong>Thu 8:00pm:</strong> Team Training (DCC)</li>
           </ul>
         </mj-text>
@@ -113,68 +81,48 @@
 
     <mj-section background-color="#fafafa">
       <mj-column>
-        <mj-text font-size="22px" font-weight="bold" color="#68246D"
-          >🧗 LAST WEEK(s) IN THE DUMC</mj-text
-        >
+        <mj-text font-size="22px" font-weight="bold" color="#68246D">🧗 LAST WEEK(s) IN THE DUMC</mj-text>
         <mj-divider border-width="2px" border-color="#68246D" />
 
-        <mj-text font-size="18px" font-weight="bold"
-          >NUBS Round 2</mj-text
-        >
+        <mj-text font-size="18px" font-weight="bold">NUBS Round 2</mj-text>
+        <mj-text> I'm told the team headed to Big Depot, however I've been denied a recap. I'll assume you guys did well, you always do <3 </mj-text>
+        <mj-text font-size="18px" font-weight="bold">Peak Meet A</mj-text>
         <mj-text>
-          I'm told the team headed to Big Depot, however I've been denied a recap. I'll assume you guys did well, you always do <3
+          O great Ourea, cast your gaze across the continents and lend me your voice; look upon your ancient siblings in the frost-bitten Peaks, and grant me the strength to sing of our heroes, our demigods, our kittens. For theirs is a tale of bravery against all odds, even when faced with Boreas' immovable resolve.<br />
+          &nbsp;&nbsp;&nbsp;&nbsp;Against icy gusts, Leakey turned his cloak in a futile attempt to preserve some warmth. Trembling digits clutched the rope which he had strung his last hopes to. Dangling some feet below he sacrificed his last sustenance to the drop: a round leavened bread. Secured by a knot to rival that at Gordium, a gift from a daughter of Hephaestus, it hung an enticing bait to those below. Afront him a milky fog hung, as if the high priests of Dionysus themselves had tripped, spilling his white wine of the kine across the lands. As our hero gazed out, lost, he muttered a prayer to sea-born Glaucos through chattering teeth.<br />
+          &nbsp;&nbsp;&nbsp;&nbsp;But how did our glistening demigod Leakey, he of great fame amongst the council of SCONE, come to stand alone in this frigid wasteland? The song I sing must reach on the wind further into Boreas' domain, as our most esteemed kittens made their final sacrifices so Hermes may look kindly on their travels.
         </mj-text>
-        <mj-text font-size="18px" font-weight="bold"
-          >Peak Meet A</mj-text
-        >
+        <mj-text align="center">To be continued...</mj-text>
+        <mj-text font-size="18px" font-weight="bold">SCONE Round 2</mj-text>
         <mj-text>
-          O great Ourea, cast your gaze across the continents and lend me your voice; look upon your ancient siblings in the frost-bitten Peaks, and grant me the strength to sing of our heroes, our demigods, our kittens. For theirs is a tale of bravery against all odds, even when faced with Boreas' immovable resolve.</br>
-          &nbsp;&nbsp;&nbsp;&nbsp;Against icy gusts, Leakey turned his cloak in a futile attempt to preserve some warmth. Trembling digits clutched the rope which he had strung his last hopes to. Dangling some feet below he sacrificed his last sustenance to the drop: a round leavened bread. Secured by a knot to rival that at Gordium, a gift from a daughter of Hephaestus, it hung an enticing bait to those below. Afront him a milky fog hung, as if the high priests of Dionysus themselves had tripped, spilling his white wine of the kine across the lands. As our hero gazed out, lost, he muttered a prayer to sea-born Glaucos through chattering teeth.</br>
-          &nbsp;&nbsp;&nbsp;&nbsp;But how did our glistening demigod Leakey, he of great fame amongst the council of SCONE, come to stand alone in this frigid wasteland? The song I sing must reach on the wind further into Boreas' domain, as our most esteemed kittens made their final sacrifices so Hermes may look kindly on their travels. With hope in their hearts they clambered into their chariots, as song and great gaiety was expected. Our melody follows the tune of one such vessel here, making final preparation to depart the great city of Dunelm. Amongst them counted followers of the drunken god himself and a daughter of Hestia, though leading the charge stood Achilles and Patroclea themselves.</br>
-          &nbsp;&nbsp;&nbsp;&nbsp;Anxious that Achilles had forgone their cause, Patroclea sent out the two satyrs. After misstepping into a stranger's land, they found him amongst many an unfurled scroll. Upon hearing their entrance, Achilles handed his last parchment to his loyal servant, Turnitinus. Picking up his armour, Achilles turned dutifully to the door and left to join Patroclea, leaving the satyrs to run after. Finally underway, our heroes' journey remains uneventful under Hermes' blessing. With Patroclea's navigation and Achilles' hunting expertise, they ladened their chariot with the gifts of Dionysus at Achilles wise instruction and the satyrs' eager heeding.</br>
-          &nbsp;&nbsp;&nbsp;&nbsp;An inky black was falling over the sleeping hills as we see this unlikely group's first trial. An abandoned chariot and signs of a struggle leading uphill, they left their horses by the track bravely ran into the seemingly endless forest. Upon the hill, locked in a struggle with the grit, we meet yet more of our protagonists. Rusty technique beleagured by their journey made the offensive seem hopeless. That was until atop the grit a light appeared. "Jesus?" Patroclea questioned, not knowing this poem would be of Grecian origin. No reponse was heard, but the grit soon fell motionless. Sighs were stolen by the wind as our newly reinforced adventurers sought refuge for the evening.</br>
-          <ul>
-            <li>Arrival and Discovery of the Barn</li>
-            <li>Burbage: the Boulderers</li>
-            <li>The Elders of Dunelm & Cymru</li>
-            <li>Burbage: the Tradders</li>
-            <li>The Army of Caerdydd</li>
-            <li>Awaiting the Hunters' Return</li>
-            <li>Dionysus and the Riddle of the Sphynx</li>
-            <li>Curbar: the Boulderers</li>
-            <li>Curbar: the Tradders</li>
-            <li>The Lost Contingent</li>
-            <li>Escape back to Dunelm</li>
-          </ul>
-        </mj-text>
-                <mj-text font-size="18px" font-weight="bold"
-          >SCONE Round 2</mj-text
-        >
-        <mj-text>
-          As the latest victim of a messenger copy and paste (don't worry, I corrected your SPaG):</br>
-          &nbsp;&nbsp;&nbsp;&nbsp;"We've moved up 4 places on the overall leaderboard for SCONE! In R2 specifically, loads of us got in top 10 for our division, Rachel was 6th female and Jared was 5th male, I got 9th novice😛😛 Miranda is currently 6th woman overall wooppp, Jared is 4th, Ben is 5th, Sam is 8th and Arthur is 10th in men's overall!!</br>
-          &nbsp;&nbsp;&nbsp;&nbsp;A lot said they found R2 pretty hard with a lot of the routes being tricky! And then Leakey became very famous afterward amongst the scone groupchat…"</br>
+          As the latest victim of a Messenger copy and paste (don't worry, I corrected your SPaG):<br />
+          &nbsp;&nbsp;&nbsp;&nbsp;"We've moved up 4 places on the overall leaderboard for SCONE! In R2 specifically, loads of us got in top 10 for our division, Rachel was 6th female and Jared was 5th male, I got 9th novice😛😛 Miranda is currently 6th woman overall wooppp, Jared is 4th, Ben is 5th, Sam is 8th and Arthur is 10th in men's overall!!<br />
+          &nbsp;&nbsp;&nbsp;&nbsp;A lot said they found R2 pretty hard with a lot of the routes being tricky! And then Leakey became very famous afterward amongst the scone groupchat…"<br />
           <strong>- Lola</strong>
         </mj-text>
-                <mj-text font-size="18px" font-weight="bold"
-          >Peak Meet B</mj-text
-        >
+        <mj-text font-size="18px" font-weight="bold">Peak Meet B</mj-text>
         <mj-text>
-          [RECAP]
+          "The following week we travelled down to Staffordshire, to stay in the Don Whillans hut at the Roaches. After a long drive with minimal mishaps (I may have gone to the wrong coop at our agreed rest break in Barnsley - there was a pin sent), we arrived. After we had ferried all our bags into the hut, an evening stroll across the tops to the trigpoint provided a much needed unwind after the long drive. Then it was to bed in order to make the most of the next day.<br />
+          &nbsp;&nbsp;&nbsp;&nbsp;Up before dawn, porridge was ready pretty much as the day was starting, and people began to trickle out. The earliest group to set out decided that of all the routes to attempt, Valkyrie was the natural starting point. The ultra classic was not to be dispatched without a fight though, so much rope work was required, and the quick early route turned into a veritable adventure. By the time we were finishing, the boulderers had begun to emerge, and subsequently trickle over to the 5 clouds area. Many problems were tried, including but not limited to some of the Marxist lines on the Second Cloud and Tetris on the Fourth Cloud. We headed to the Chalkstorm area to try some shorter routes, then as the light was fading, Max had a quick look at the Mincer and Rhodren, but bailed. I led a quick HS called Sifta’s Quid. Then by head torch, I put a line down Obsession Fatale and started learning some of the moves. We took it down and headed inside when Ethan’s light started dying. Then a time of pasta and card games before we hit the sack again.<br />
+          &nbsp;&nbsp;&nbsp;&nbsp;An even earlier start saw the line back on Obsession Fatale before dawn had broken, and despite an attempt to remove the line and anchor gear by a pair of unknown blokes, a very successful tope rope soloing session occurred. Next time for the “lead”. During this, people had emerged and found their porridge, and even made it to some routes on the lower tier. By the time I had finished my session, nearly everyone was wrapping up their trad and were heading to the far right end of the roaches for some meet-closing play on the boulders there. I was also informed that Fran had been persuaded to try some trad, a crack route even, and he not only went willingly but also enjoyed it! I think if nothing else, this meet is proof that trad and outdoor climbing in general is worth trying with an open mind for everyone! Then came the decampment back to the cars, and cleaning of the hut.<br />
+          &nbsp;&nbsp;&nbsp;&nbsp;For the return journey, we agreed to stop in Buxton to find some supplies for the journey, as Fran had been promised an opportunity to fill his bottle from the spring water that can sometimes be found there. Alas today it was not flowing, so he had to settle with the rest of us for some Morrisons scran. Then began the journey back. Not content to let us leave peacefully, the weekend had orchestrated a crash on the A1 which some of our number were unlucky enough to get caught in the resultant traffic from. Thankfully for me, I was warned early enough to take a detour through Darlington which alleviated the hold up entirely (sorry Ethan).<br />
+          &nbsp;&nbsp;&nbsp;&nbsp;Thus concluded Peak Meet B."<br />
+          <strong>- Alasdair 🙂</strong>
         </mj-text>
+      </mj-column>
     </mj-section>
 
     <mj-section padding-top="40px">
       <mj-column border="2px dashed #68246D" border-radius="10px">
-        <mj-text
-          align="center"
-          font-size="20px"
-          font-weight="bold"
-          color="#68246D"
-          >💪 WAD OF THE WEEK</mj-text
-        >
+        <mj-text align="center" font-size="20px" font-weight="bold" color="#68246D">💪 WAD OF THE WEEK(s)</mj-text>
         <mj-text align="center" font-style="italic">
-          [WAD]
+          It would be impossible to choose just one from the last couple weeks, so congratulations to:
+          <ul style="list-style-position: inside; padding-left: 0">
+            <li>Everyone who scored so incredibly well at SCONE</li>
+            <li>Everyone who tried something new or out of their comfort zone on the meets</li>
+            <li>Alasdair and Glenny for organising two incredible meets</li>
+            <li>...and of course our glistening demigod Leakey</li>
+          </ul>
         </mj-text>
       </mj-column>
     </mj-section>
@@ -190,39 +138,18 @@
 
     <mj-section background-color="#222222" padding="40px 20px">
       <mj-column vertical-align="middle">
-        <mj-image
-          width="120px"
-          src="https://harryrich02.github.io/DUMC/img/dumcLogo.png"
-          alt="DUMC Logo"
-        />
+        <mj-image width="120px" src="https://harryrich02.github.io/DUMC/img/dumcLogo.png" alt="DUMC Logo" />
       </mj-column>
       <mj-column vertical-align="middle">
-        <mj-text
-          color="#ffffff"
-          font-size="14px"
-          align="center"
-          padding-bottom="10px"
-        >
+        <mj-text color="#ffffff" font-size="14px" align="center" padding-bottom="10px">
           <strong>Durham University Mountaineering Club</strong>
         </mj-text>
         <mj-social font-size="15px" icon-size="30px" mode="horizontal">
-          <mj-social-element
-            name="instagram"
-            href="https://www.instagram.com/du.mountaineering"
-            background-color="#68246D"
-          ></mj-social-element>
-          <mj-social-element
-            name="facebook"
-            href="https://www.facebook.com/groups/DUMC.Forum"
-            background-color="#68246D"
-          ></mj-social-element>
+          <mj-social-element name="instagram" href="https://www.instagram.com/du.mountaineering" background-color="#68246D"></mj-social-element>
+          <mj-social-element name="facebook" href="https://www.facebook.com/groups/DUMC.Forum" background-color="#68246D"></mj-social-element>
         </mj-social>
         <mj-text align="center" font-size="13px" padding-top="15px">
-          <a
-            href="https://mountaineeringclub.webspace.durham.ac.uk/"
-            style="color: #ffffff; text-decoration: underline"
-            >Visit our Website</a
-          >
+          <a href="https://mountaineeringclub.webspace.durham.ac.uk/" style="color: #ffffff; text-decoration: underline">Visit our Website</a>
         </mj-text>
       </mj-column>
     </mj-section>
